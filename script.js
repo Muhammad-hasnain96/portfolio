@@ -12,7 +12,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "Software & Embedded Systems Engineer",
     "IoT & Telemetry Specialist (ESP32)",
     "Computer Vision Developer (OpenCV)",
-    "Full-Stack Web Engineer (Vue 3 / Flask)"
+    "Full-Stack Web Engineer (React / Vue / Express)"
   ];
 
   const typingElement = document.querySelector(".typing");
